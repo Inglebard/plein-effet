@@ -1,0 +1,74 @@
+# Plein Effet - French
+# See lang-en.txt for how to translate the game.
+
+language_name = FRANÇAIS
+
+# Menu
+title_pause = Pause
+title_win = Couloir dégagé
+title_over = Partie terminée
+hint_start = GESTE VIF AU CONTACT : TRAJECTOIRE COURBE
+hint_pause = SIMULATION SUSPENDUE.
+play = JOUER
+play_again = REJOUER
+resume = REPRENDRE
+threat = MENACE
+threat_low = FAIBLE
+threat_normal = NORMAL
+threat_high = CRITIQUE
+stick = STICK
+stick_direct = DIRECT
+stick_glide = GLISSÉ
+sound = SON
+crt = EFFET CATHODIQUE
+telemetry = TÉLÉMÉTRIE
+language = LANGUE
+yes = OUI
+no = NON
+abandon = ABANDONNER
+quit = QUITTER
+confirm = A : VALIDER
+best = RECORD {n}
+
+# End of a game
+points = {n} POINTS
+all_destroyed = TOUS DÉTRUITS
+stopped_by = ARRÊT FACE À {name}
+new_best = RECORD !
+
+# Top bar and telemetry (short words)
+score = SCORE
+balls = BALLES
+top_view = VUE DE DESSUS
+side_view = VUE DE CÔTÉ
+offset = ÉCART
+speed = VITESSE
+spin = EFFET
+distance = DISTANCE
+
+# Messages during play
+serve = A POUR SERVIR
+impact = IMPACT
+destroyed = {name} DÉTRUIT
+bonus = BONUS {n}
+cleared = COULOIR DÉGAGÉ
+contact_lost = CONTACT PERDU
+no_balls = PLUS DE BALLES
+
+# Points shown next to the ball
+won = GAGNÉ
+shot_full_spin = PLEIN EFFET
+shot_spin = EFFET
+shot_center = PLEIN CENTRE
+
+# Opponents, one per level
+tetra = TÉTRA
+octa = OCTA
+cube = CUBE
+prism = PRISME
+hexa = HEXA
+cubocta = CUBOCTA
+icosa = ICOSA
+dodeca = DODÉCA
+stella = STELLA
+tesseract = TESSERACT

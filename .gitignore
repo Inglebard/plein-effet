@@ -1,0 +1,5 @@
+dist/
+tests/out/
+__pycache__/
+*.love
+.DS_Store

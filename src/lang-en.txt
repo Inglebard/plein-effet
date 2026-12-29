@@ -1,0 +1,82 @@
+# Plein Effet - English
+#
+# To translate the game, copy this file to lang-xx.txt (xx is the language code,
+# for example "de" or "pt_BR") and translate the right-hand side of each line.
+# Keep the names on the left and the {words} in braces. Save the file as UTF-8.
+# A line that you leave out is shown in English.
+#
+# Alphabet missing from the game fonts (Cyrillic, Greek, Japanese...)? Put a .ttf
+# file next to this one and add a line such as:  font = my-font.ttf
+
+# Name of the language, as shown in the menu
+language_name = ENGLISH
+
+# Menu
+title_pause = Pause
+title_win = Corridor cleared
+title_over = Game over
+hint_start = QUICK SWIPE ON CONTACT: CURVED SHOT
+hint_pause = SIMULATION SUSPENDED.
+play = PLAY
+play_again = PLAY AGAIN
+resume = RESUME
+threat = THREAT
+threat_low = LOW
+threat_normal = NORMAL
+threat_high = CRITICAL
+stick = STICK
+stick_direct = DIRECT
+stick_glide = GLIDE
+sound = SOUND
+crt = CRT EFFECT
+telemetry = TELEMETRY
+language = LANGUAGE
+yes = YES
+no = NO
+abandon = ABANDON
+quit = QUIT
+confirm = A: CONFIRM
+best = BEST {n}
+
+# End of a game
+points = {n} POINTS
+all_destroyed = ALL DESTROYED
+stopped_by = STOPPED BY {name}
+new_best = NEW BEST!
+
+# Top bar and telemetry (short words)
+score = SCORE
+balls = BALLS
+top_view = TOP VIEW
+side_view = SIDE VIEW
+offset = OFFSET
+speed = SPEED
+spin = SPIN
+distance = DISTANCE
+
+# Messages during play
+serve = PRESS A TO SERVE
+impact = IMPACT
+destroyed = {name} DESTROYED
+bonus = BONUS {n}
+cleared = CORRIDOR CLEARED
+contact_lost = CONTACT LOST
+no_balls = NO BALLS LEFT
+
+# Points shown next to the ball
+won = POINT
+shot_full_spin = FULL SPIN
+shot_spin = SPIN
+shot_center = DEAD CENTER
+
+# Opponents, one per level
+tetra = TETRA
+octa = OCTA
+cube = CUBE
+prism = PRISM
+hexa = HEXA
+cubocta = CUBOCTA
+icosa = ICOSA
+dodeca = DODECA
+stella = STELLA
+tesseract = TESSERACT

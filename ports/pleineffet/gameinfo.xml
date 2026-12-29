@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Plein Effet.sh</path>
+    <name>Plein Effet</name>
+    <desc>A wireframe 3D racket game in a spaceship corridor. Swipe the racket as you hit the ball to curve it past ten rotating polyhedra, from the tetrahedron to the tesseract.</desc>
+    <releasedate>20261229T000000</releasedate>
+    <developer>@AUTHOR@</developer>
+    <publisher>@AUTHOR@</publisher>
+    <genre>Arcade</genre>
+    <image>./pleineffet/screenshot.png</image>
+  </game>
+</gameList>
